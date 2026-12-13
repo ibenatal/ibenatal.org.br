@@ -25,6 +25,11 @@ export type SlideItem = {
    * e o que aparece para quem pediu menos animação no sistema).
    */
   video?: { av1: string; h264: string };
+  /**
+   * Preenche o slide em qualquer tela, cortando só o lado direito. Para artes mais largas que 16:9
+   * com o texto à esquerda, que o recorte central cortaria.
+   */
+  anchorLeft?: boolean;
 };
 
 interface HomeCarouselProperties {
@@ -94,7 +99,11 @@ export default function HomeCarousel({ slides }: HomeCarouselProperties) {
                 src={slide.image}
                 alt={slide.imageAlt}
                 fill
-                className="object-contain object-center lg:object-cover"
+                className={
+                  slide.anchorLeft
+                    ? 'object-cover object-left'
+                    : 'object-contain object-center lg:object-cover'
+                }
                 priority
                 quality={90}
                 sizes="100vw"

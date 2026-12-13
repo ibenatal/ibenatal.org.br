@@ -3,10 +3,11 @@ import type { SlideItem } from '@/components/HomeCarousel';
 export const homeSlides: SlideItem[] = [
   {
     id: 1,
-    image: '/images/carousel/carrossel-01.jpg',
+    image: '/images/carousel/carrossel-01-cantata-de-natal.jpg',
     imageAlt:
-      'Culto de aniversário de 57 anos da Igreja Batista da Esperança: Proclamando Cristo, nossa única esperança! 22 de novembro, às 18h, na R. Adolfo Gordo, 1188, Cidade da Esperança',
+      'Cantata de Natal "Jesus, a esperança dos homens": 25 de dezembro, às 18h, na IBENatal',
     overlay: false,
+    anchorLeft: true,
   },
   {
     id: 2,
