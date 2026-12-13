@@ -165,6 +165,24 @@ export const MOCK_TRANSMISSIONS: LiveTransmission[] = [
     videoId: 'W18dIWhoG1Y',
     publishedAt: '2026-11-15',
   },
+  {
+    id: '24',
+    title: 'Culto de Aniversário: 57 anos',
+    videoId: 'Pl-Pnxcjsqk',
+    publishedAt: '2026-11-22',
+  },
+  {
+    id: '25',
+    title: 'Culto de Celebração',
+    videoId: 'tFF0P9S6RFQ',
+    publishedAt: '2026-11-29',
+  },
+  {
+    id: '26',
+    title: 'Culto de Celebração',
+    videoId: 'N_uFEd_dxVk',
+    publishedAt: '2026-12-06',
+  },
 ];
 
 export const YOUTUBE_CHANNEL_STREAMS = 'https://www.youtube.com/c/@Ibenatal/streams';
